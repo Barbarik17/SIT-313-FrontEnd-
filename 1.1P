@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="1P.css" />
+    <style>
+        /* Basic Reset and Font */
+        * {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: deepskyblue;
+        }
+
+        /* Navigation Bar */
+        .one {
+            background-color: white;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+        }
+        a {
+            margin-right: 50px;
+            text-decoration: none;
+            color: deepskyblue;
+            font-weight: bold;
+        }
+
+        /* Image Hover Text */
+        .hover-text {
+            position: absolute;
+            top: 90%;
+            width: 100%;
+            text-align: center;
+            color: black;
+            font-size: 18px;
+            opacity: 0;
+            background-color: rgb(149, 134, 134, 0.7);
+            padding: 5px 0;
+            transition: opacity 0.3s ease;
+        }
+        .two {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .two:hover .hover-text {
+            opacity: 1;
+        }
+
+        /* Profile Image */
+        #box1 {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-image: url("profilephoto.jpg");
+            background-size: cover;
+            background-position: center;
+            margin: 40px auto;
+        }
+
+        /* Projects */
+        .projects, .project, .projec {
+            width: 300px;
+            height: 300px;
+            border-radius: 25%;
+            background-size: cover;
+            background-position: center;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+        .projects {
+            background-image: url("project1.jpg");
+            margin-top: 20px;
+        }
+        .project {
+            background-image: url("project2.jpg");
+            margin-top: 20px;
+        }
+        
+        
+        /* Container for Photos */
+        #container {
+            border: 2px solid black;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 650px;
+            margin: 30px auto;
+        }
+        #pic1, #pic2, #pic3, #pic4 {
+            height: 150px;
+            width: 150px;
+            border: 2px solid black;
+            margin-right: 10px;
+            background-size: cover;
+            background-position: center;
+        }
+        #pic1 { background-image: url("deakin1.jpeg"); }
+        #pic2 { background-image: url("deakin2.jpeg"); }
+        #pic3 { background-image: url("deakin3.jpeg"); }
+        #pic4 { background-image: url("deakin5.jpg"); }
+
+        /* Additional styling for headings and paragraphs */
+        hr {
+            margin: 20px auto;
+            border: 1px solid #ccc;
+        }
+        p {
+            text-align: center;
+            font-size: larger;
+            margin: 20px 0;
+        }
+        /* Profile section styling */
+        .profile-section {
+            text-align: center;
+            padding: 20px;
+        }
+        /* Centering the projects and images */
+        .section-heading {
+            text-align: center;
+            font-size: large;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="one">
+        <a href="#">About</a>
+        <a href="#">Work</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Profile Image with Hover Text -->
+    <div class="two">
+        <img src="Deakin.jpg" alt="Profile Picture" style="width:100%;">
+        <div class="hover-text">Hey, I'm Sidharth</div>
+    </div>
+
+    <!-- Profile Description -->
+    <div class="profile-section">
+        <div id="box1"></div>
+        <div class="job-title">
+            <p style="text-align: center;">
+                I am a full-stack web developer based in Melbourne, Australia.
+            </p>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <hr style="width: 150px;">
+    <div class="section-heading">Here's what I've done so far</div>
+    <div class="projects">
+      
+        
+    </div>
+    <div class="project">
+       
+    </div>
+
+
+    <!-- Photos Section -->
+    <hr style="width: 150px;">
+    <div class="section-heading">My Photos</div>
+    <div id="container">
+        <div id="pic1"></div>
+        <div id="pic2"></div>
+        <div id="pic3"></div>
+        <div id="pic4"></div>
+    </div>
+</body>
+</html>
